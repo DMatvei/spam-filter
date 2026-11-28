@@ -7,7 +7,9 @@ authors = [
     { email = "matvei.dranitsyn@yandex.ru" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.1",
+]
 
 [project.scripts]
 spam-filter = "spam_filter:main"
